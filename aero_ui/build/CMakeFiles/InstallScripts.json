@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Works/Personal/Coding/Aero/aero_ui/build/cmake_install.cmake",
+		"D:/Works/Personal/Coding/Aero/aero_ui/build/third_party/glfw/cmake_install.cmake",
+		"D:/Works/Personal/Coding/Aero/aero_ui/build/third_party/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,33 @@
+[package]
+name = "aero_core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# 宇宙最快 Hash，完美契合 CAS 存储
+blake3 = "1.5.0"
+# SQLite 绑定，开启 bundled 自动编译 sqlite 源码，开启 chrono 支持时间格式
+rusqlite = { version = "0.31.0", features = ["bundled", "chrono", "load_extension"] }
+# 也许日后需要序列化 JSON 或配置
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+# 时间处理
+chrono = "0.4"
+loro = "1.12.0"
+notify = "8.2.0"
+dashmap = "6.2.1"
+axum = { version = "0.8.9", optional = true, features = ["ws", "macros"] }
+tokio = { version = "1.52.3", features = ["rt-multi-thread", "macros", "fs", "io-util"], optional = true }
+tokio-util = { version = "0.7.13", features = ["io"], optional = true }
+tower-http = { version = "0.6.11", features = ["cors", "fs"], optional = true }
+image = { version = "0.25", optional = true }
+fast_image_resize = { version = "5.0", optional = true }
+ort = "2.0.0-rc.12"
+tokenizers = { version = "0.23.1", default-features = false, features = ["fancy-regex"] }
+ndarray = "0.17.2"
+bytemuck = "1.25.0"
+sqlite-vec = "0.1.9"
+
+[features]
+default = ["server"]
+server = ["dep:axum", "dep:tokio", "dep:tokio-util", "dep:tower-http", "dep:image", "dep:fast_image_resize"]

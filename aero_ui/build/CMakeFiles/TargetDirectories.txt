@@ -1,0 +1,10 @@
+D:/Works/Personal/Coding/Aero/aero_ui/build/CMakeFiles/AeroUI.dir
+D:/Works/Personal/Coding/Aero/aero_ui/build/CMakeFiles/INSTALL.dir
+D:/Works/Personal/Coding/Aero/aero_ui/build/CMakeFiles/ALL_BUILD.dir
+D:/Works/Personal/Coding/Aero/aero_ui/build/CMakeFiles/ZERO_CHECK.dir
+D:/Works/Personal/Coding/Aero/aero_ui/build/third_party/glfw/CMakeFiles/uninstall.dir
+D:/Works/Personal/Coding/Aero/aero_ui/build/third_party/glfw/CMakeFiles/INSTALL.dir
+D:/Works/Personal/Coding/Aero/aero_ui/build/third_party/glfw/CMakeFiles/ALL_BUILD.dir
+D:/Works/Personal/Coding/Aero/aero_ui/build/third_party/glfw/src/CMakeFiles/glfw.dir
+D:/Works/Personal/Coding/Aero/aero_ui/build/third_party/glfw/src/CMakeFiles/update_mappings.dir
+D:/Works/Personal/Coding/Aero/aero_ui/build/third_party/glfw/src/CMakeFiles/INSTALL.dir

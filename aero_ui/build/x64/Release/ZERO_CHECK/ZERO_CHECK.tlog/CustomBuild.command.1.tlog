@@ -1,0 +1,10 @@
+^D:\WORKS\PERSONAL\CODING\AERO\AERO_UI\BUILD\CMAKEFILES\287D144231E4316B21B206B7472944CC\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Works/Personal/Coding/Aero/aero_ui -BD:/Works/Personal/Coding/Aero/aero_ui/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Works/Personal/Coding/Aero/aero_ui/build/AeroUI.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

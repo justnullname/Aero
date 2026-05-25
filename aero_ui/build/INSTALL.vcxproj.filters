@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Works\Personal\Coding\Aero\aero_ui\build\CMakeFiles\287d144231e4316b21b206b7472944cc\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E3E51EBC-E11C-3BDA-8333-2F188F649324}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

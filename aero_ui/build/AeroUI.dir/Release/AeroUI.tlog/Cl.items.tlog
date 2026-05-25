@@ -1,0 +1,9 @@
+D:\Works\Personal\Coding\Aero\aero_ui\src\main.cpp;D:\Works\Personal\Coding\Aero\aero_ui\build\AeroUI.dir\Release\main.obj
+D:\Works\Personal\Coding\Aero\aero_ui\src\decoder\ImageDecoder.cpp;D:\Works\Personal\Coding\Aero\aero_ui\build\AeroUI.dir\Release\ImageDecoder.obj
+D:\Works\Personal\Coding\Aero\aero_ui\third_party\imgui\imgui.cpp;D:\Works\Personal\Coding\Aero\aero_ui\build\AeroUI.dir\Release\imgui.obj
+D:\Works\Personal\Coding\Aero\aero_ui\third_party\imgui\imgui_demo.cpp;D:\Works\Personal\Coding\Aero\aero_ui\build\AeroUI.dir\Release\imgui_demo.obj
+D:\Works\Personal\Coding\Aero\aero_ui\third_party\imgui\imgui_draw.cpp;D:\Works\Personal\Coding\Aero\aero_ui\build\AeroUI.dir\Release\imgui_draw.obj
+D:\Works\Personal\Coding\Aero\aero_ui\third_party\imgui\imgui_tables.cpp;D:\Works\Personal\Coding\Aero\aero_ui\build\AeroUI.dir\Release\imgui_tables.obj
+D:\Works\Personal\Coding\Aero\aero_ui\third_party\imgui\imgui_widgets.cpp;D:\Works\Personal\Coding\Aero\aero_ui\build\AeroUI.dir\Release\imgui_widgets.obj
+D:\Works\Personal\Coding\Aero\aero_ui\third_party\imgui\backends\imgui_impl_glfw.cpp;D:\Works\Personal\Coding\Aero\aero_ui\build\AeroUI.dir\Release\imgui_impl_glfw.obj
+D:\Works\Personal\Coding\Aero\aero_ui\third_party\imgui\backends\imgui_impl_vulkan.cpp;D:\Works\Personal\Coding\Aero\aero_ui\build\AeroUI.dir\Release\imgui_impl_vulkan.obj

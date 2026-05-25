@@ -1,0 +1,38 @@
+# Rust compilation targets and build logs
+target/
+**/*.rs.bk
+aero_core/out.bin
+aero_core/build_err.log
+aero_core/vec0.dll
+aero_core/out/
+
+# ONNX Models (Large files, users should load them locally)
+**/models/*.onnx
+**/models/*.json
+
+# Node.js dependencies and build distribution folders
+node_modules/
+dist/
+.eslintcache
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Eagle library & caches (Personal local library database)
+*.eagle/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE config files and operating system extras
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
